@@ -2,6 +2,8 @@
 
 AI steering committees provide oversight for major AI initiatives and help ensure alignment with organizational strategy, risk management, and operational priorities.
 
+The committee exists to decide, not to be informed. Status belongs in the pre-read; meeting time belongs to decisions, risks, and blockers (see `docs/04-governance-model.md`).
+
 ---
 
 ## Meeting Information
@@ -10,31 +12,44 @@ Meeting Type: AI Program Steering Committee
 Frequency: Monthly  
 Meeting Duration: 60 minutes
 
+## Pre-Read (sent two business days ahead)
+
+- Executive status update for the program (see `templates/executive-status-update-template.md`)
+- Decisions requested this meeting, each stated in one paragraph: the decision, the options, the recommendation, the cost of waiting
+- Risk register changes since last meeting
+- Value dashboard for live initiatives (see `docs/07-metrics-and-value-realization.md`)
+
+Members are expected to read the pre-read. Items with no decision and no discussion need are handled in the pre-read alone and do not take meeting time.
+
 ---
 
 ## Sample Agenda
 
-### 1. Program Overview (10 minutes)
+### 1. Decisions Required (20 minutes)
 
-Program Lead provides a brief summary of overall program status.
+Taken first, while the full committee is present — not last, when time runs out.
 
-Topics may include:
+Examples:
 
-- current program status
-- key achievements since last meeting
-- overall delivery progress
+- approval of new AI initiatives into pilot
+- pilot → production approvals
+- expansion of pilot programs
+- acceptance of material risks
+- stopping an initiative
+
+Each decision is recorded in the decision log before the meeting closes, with the decider, the date, and any conditions.
 
 ---
 
-### 2. Initiative Updates (15 minutes)
+### 2. Initiative Exceptions (15 minutes)
 
-Review progress on active AI initiatives.
+Only initiatives that are off track, blocked, or requesting a change. On-track initiatives do not present.
 
 Topics may include:
 
-- pilot progress
-- operational integration updates
-- model performance improvements
+- pilot progress against its evaluation window
+- blockers needing a decision or an escalation
+- scope or success-metric change requests
 
 ---
 
@@ -47,36 +62,31 @@ Topics may include:
 - regulatory considerations
 - data privacy concerns
 - operational risks
+- accepted risks coming due for review
 
 ---
 
-### 4. Decisions Required (15 minutes)
+### 4. Value Review (10 minutes)
 
-Discuss and approve key program decisions.
+Live initiatives against their baselines, on the quarterly deep-dive or by exception in other months.
 
-Examples:
+Topics may include:
 
-- approval of new AI initiatives
-- expansion of pilot programs
-- investment in additional data infrastructure
+- adoption rates vs. plan
+- outcome metrics vs. baseline
+- expand / continue / fix / stop recommendations
 
 ---
 
-### 5. Upcoming Milestones (5 minutes)
+### 5. Upcoming Milestones and Close (5 minutes)
 
-Review major upcoming milestones and timelines.
+Review major upcoming milestones and confirm the decisions recorded in this meeting.
 
 Examples:
 
-- pilot completion
-- production deployment
+- pilot evaluation windows closing
+- production deployments
 - operational training
-
----
-
-### 6. Open Discussion (5 minutes)
-
-Opportunity for steering committee members to raise additional questions or considerations.
 
 ---
 
